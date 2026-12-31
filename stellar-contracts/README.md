@@ -39,8 +39,4 @@ Needs Rust 1.91+, stellar-cli 30+ and `rustup target add wasm32v1-none`.
 - Barring defaulters is the backend's job: read the `Dissolved` event.
 - `books()` returns each term of the balance equation.
 
-## MySQL
-
-Run `migrate.sql`. `current_cycle` = contract `cycle` + 1.
-
 Unaudited.
