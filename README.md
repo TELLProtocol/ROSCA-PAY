@@ -29,5 +29,5 @@ Please keep the private repository's contents confidential and use them only for
 
 Thank you for your understanding, and for taking the time to review AjọPay.
 
-**Saxifrage**
+**Joel Akudike**
 Solo developer, AjọPay
