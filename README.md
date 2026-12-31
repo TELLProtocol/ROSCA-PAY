@@ -1,6 +1,6 @@
-# AjọPay
+# ROSA-PAY
 
-AjọPay brings **Ajo**, the traditional rotating savings circle (also known as esusu), on-chain. It is a non-custodial product, built as an installable Progressive Web App (PWA).
+ROSAPay brings the traditional rotating savings circle (also known as ajo, esusu), on-chain. It is a non-custodial product, built as an installable Progressive Web App (PWA).
 
 ## A note to the judges
 
